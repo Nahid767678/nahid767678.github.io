@@ -1,0 +1,190 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nahid — Personal Space</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background: #090909;
+      color: #f5f5f5;
+      font-family: Arial, sans-serif;
+      min-height: 100vh;
+      padding: 30px 8%;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 0;
+      border-bottom: 1px solid #252525;
+    }
+
+    .logo { font-size: 21px; font-weight: bold; }
+
+    nav a {
+      color: #aaa;
+      text-decoration: none;
+      margin-left: 22px;
+      font-size: 14px;
+    }
+
+    nav a:hover { color: white; }
+
+    .hero {
+      max-width: 750px;
+      margin: 140px auto 100px;
+    }
+
+    .tag {
+      color: #999;
+      font-size: 13px;
+      letter-spacing: 2px;
+      margin-bottom: 25px;
+    }
+
+    h1 {
+      font-size: clamp(48px, 9vw, 85px);
+      letter-spacing: -4px;
+      line-height: 1.05;
+      margin-bottom: 25px;
+    }
+
+    h1 span { color: #777; }
+
+    .intro {
+      color: #999;
+      font-size: 17px;
+      line-height: 1.8;
+      max-width: 550px;
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 35px;
+      padding: 14px 24px;
+      border: 1px solid #555;
+      border-radius: 5px;
+      color: white;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    .button:hover {
+      background: white;
+      color: black;
+    }
+
+    section {
+      max-width: 750px;
+      margin: 0 auto 85px;
+    }
+
+    h2 {
+      font-size: 25px;
+      margin-bottom: 22px;
+    }
+
+    .description {
+      color: #999;
+      line-height: 1.9;
+      font-size: 15px;
+    }
+
+    .interests {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 20px;
+    }
+
+    .interests span {
+      border: 1px solid #333;
+      padding: 12px 17px;
+      border-radius: 5px;
+      color: #bbb;
+      font-size: 14px;
+    }
+
+    footer {
+      border-top: 1px solid #252525;
+      padding: 30px 0;
+      color: #666;
+      text-align: center;
+      font-size: 13px;
+    }
+
+    @media (max-width: 600px) {
+      body { padding: 20px 6%; }
+      nav a { margin-left: 10px; font-size: 12px; }
+      .hero { margin-top: 110px; }
+      h1 { letter-spacing: -2px; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav>
+    <div class="logo">N.</div>
+    <div>
+      <a href="#about">About</a>
+      <a href="#interests">Interests</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <div class="hero">
+    <div class="tag">WELCOME TO MY WORLD</div>
+    <h1>I'm Nahid.<br><span>Still becoming.</span></h1>
+    <p class="intro">
+      Just a curious mind exploring technology, creativity,
+      business and everything in between.
+      This is my little corner of the internet.
+    </p>
+    <a href="#about" class="button">Get to know me ↘</a>
+  </div>
+
+  <section id="about">
+    <h2>A little about me.</h2>
+    <p class="description">
+      I'm someone who loves learning new things,
+      exploring ideas and figuring out how the world works.
+      I'm interested in building things, improving myself
+      and creating something meaningful.
+    </p>
+  </section>
+
+  <section id="interests">
+    <h2>Things I enjoy.</h2>
+    <div class="interests">
+      <span>Technology</span>
+      <span>Anime</span>
+      <span>Football</span>
+      <span>Business</span>
+      <span>Music</span>
+      <span>Creativity</span>
+      <span>Learning</span>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Let's connect.</h2>
+    <p class="description">
+      More to come. This is just the beginning.
+    </p>
+    <a href="mailto:your-email@example.com" class="button">
+      Say hello ↗
+    </a>
+  </section>
+
+  <footer>
+    © 2026 Nahid. Made with curiosity.
+  </footer>
+
+</body>
+</html>
